@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>ICT 10 PYTHON</title>
+    <style>
+
+        .nav-item {
+            text-align: center;
+        }
+
+        nav.fixed-top {
+            top: 1px;
+            background-color: white;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+            border-width: 10px;
+            border-color: #1A2A80;
+            padding: 30px;
+            border-style: solid;
+        }
+
+        header {
+            font-family: 'Parkinsans', sans-serif;
+		    font-weight: 500;
+        }
+
+        body {
+            font-family: 'Parkinsans', sans-serif;
+		    font-weight: 500;
+            margin: 0;
+            padding-top: 80px;
+            color: #0D1164;
+        }
+
+        h1 {
+            font-size: 20px;
+            margin-left: 20px; 
+        }
+
+        .main-section {
+            margin-top: 130px;
+            text-align: center;
+        }
+
+        .about-section {
+            text-align: center;
+            margin-bottom: 100px;
+        }
+
+        .grade-calculator-page {
+            justify-content: center; 
+            align-items: flex-start;
+            padding: 50px 0;
+            min-height: 100vh; 
+        }
+
+        .grade-calculator-page > .container {
+            width: auto; 
+            max-width: 750px; 
+            padding: 0; 
+        }
+
+        .grade-calculator-page > .container {
+            background-color: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            margin-top: 100px; 
+        }
+
+        body button {
+            background-color: #1A2A80;
+            color: white;
+            width: auto;
+            padding: 20px;
+            border-radius: 40px
+        }
+
+        body button:hover {
+            color: #EA2264;
+        }
+
+        h1 {
+            color: #1A2A80;
+            font-weight: bold ;
+        }
+
+        input {
+            border-radius: 30px;
+            padding: 12px;
+        }
+
+        .navbar button {
+            border-radius: 0;
+            border: none;
+            background-color: transparent;
+            padding: 0 10px;
+        }
+
+        .nav-item .nav-link {
+            color: #0D1164;
+        }
+
+        .nav-item .nav-link:hover {
+            color: #EA2264;
+        }
+
+        .grade-pair {
+          align-items: center;
+          gap: 20px;
+          justify-content: center;  
+        }
+
+</style>
+
+
+    
+        <header>
+
+        <!-- NAVBAR DESIGN AREA -->
+        <div class="navbar">
+            <nav class="navbar navbar-expand-md fixed-top";>
+                <div class="container-fluid">
+
+                    <h1><span style="color: #EA2264;"> O</span>peration <span style="color: #EA2264;">B</span>rotherhood <span style="color: #EA2264;">Montessori</span> Center</h1>
+
+                        <div class="d-flex w-100" >
+                            <ul class="navbar-nav mx-auto">
+                                                <li class="nav-item">
+                                                    <button><a class="nav-link" href="index.html">Home</a></button>
+                                                </li>
+                                                <li class="nav-item">
+                                                    <button><a class="nav-link" href="index_gwa.html">GWA Calculator</a></button>
+                                                </li>
+                                                <li class="nav-item">
+                                                    <button><a class="nav-link" href="index_schoolclub.html"> School Clubs</a></button>
+                                                </li>
+                                                </ul>
+                                            </div>
+
+                                            <form class="d-flex">
+                                            <input class="form-control" type="text" placeholder="search...">
+                                            <button style="color: #1A2A80; margin-right: 20px;" type="button">Search</button>
+                                        </form>
+                                    </div>
+                                </nav>
+                            </div>
+                        </header>
+        
+        <body>
+            
+            <!-- This section contains the file for the fonts -->
+            <div class="fonts">
+			<link rel="preconnect" href="https://fonts.googleapis.com">
+			<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+			<link href="https://fonts.googleapis.com/css2?family=Barriecito&family=Host+Grotesk:ital,wght@0,300..800;1,300..800&family=Parkinsans:wght@300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+
+			<link rel="preconnect" href="https://fonts.googleapis.com">
+			<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+			<link href="https://fonts.googleapis.com/css2?family=Barriecito&family=Caveat&family=Host+Grotesk:ital,wght@0,300..800;1,300..800&family=Parkinsans:wght@300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+	        </div>
+
+            <main class="grade-calculator-page">
+
+                <div class="container">
+            
+                    <h1>Student <span style="color: #EA2264;">Grade</span> Calculator</h1>
+                    
+
+                    <br><br>
+
+                    
+                    <h2> Student's <span style="color: #EA2264;">Information</span> </h2>
+                    <div class="name">
+                        <input type="text" placeholder="First Name" id="studentFirstName">
+                        <input type="text" placeholder="Last Name" id="studentLastName">
+                    </div>
+
+                    <br><br>
+
+                    <h2> Student's <span style="color: #EA2264;">Grades</span> </h2>
+
+                    <br><br>
+                
+                    <div class="grade-pair">
+                    <h3>Science:</h3> 
+                    <input type="number" id="grade_Science">
+                    </div>
+
+                    <br>
+
+                    <div class="grade-pair">
+                    <h3>English:</h3> 
+                    <input type="number" id="grade_English">
+                    </div>
+
+                    <br>
+
+                    <div class="grade-pair">
+                    <h3>Math:</h3> 
+                    <input type="number" id="grade_Math">
+                    </div>
+
+                    <br>
+
+                    <div class="grade-pair">
+                    <h3>Philosophy:</h3> 
+                    <input type="number" id="grade_Philosophy">
+                    </div>
+
+                    <br>
+
+                    <div class="grade-pair">
+                    <h3>Filipino:</h3> 
+                    <input type="number" id="grade_Filipino">
+                    </div>
+
+                    <br>
+
+                    <div class="grade-pair">
+                    <h3>ICT:</h3> 
+                    <input type="number" id="grade_ICT">
+                    </div>
+
+                    <br>
+
+                    <div class="grade-pair">
+                    <h3>PE:</h3> 
+                    <input type="number" id="grade_PE">
+                    </div>
+
+                    <br>
+
+                    <div class="grade-pair">
+                    <h3>VE:</h3> 
+                    <input type="number" id="grade_VE">
+                    </div>
+
+                    <br>
+
+                    <div class="grade-pair">
+                    <h3>Music and Arts:</h3>
+                    <input type="number" id="grade_Music and Arts">
+                    </div>
+
+                    <br>
+
+                    <div class="grade-pair">
+                    <h3>CAT:</h3> 
+                    <input type="number" id="grade_CAT">
+                    </div>
+
+                    <br>
+
+                    <div class="grade-pair">
+                    <h3>TLE:</h3> 
+                    <input type="number" id="grade_TLE">
+                    </div>    
+
+                    <br><br>
+
+                    <button py-click="general_weighted_average">Calculate GWA</button>
+                    </div>
+
+                <br>
+
+                <div id="pfgrades"></div>
+
+                <!--LINE BREAK-->
+                <div id="student_info" style="font-weight: bold; margin-top: 50px;"></div>
+                <br>
+                <div id="allGrades" style="white-space: pre;"></div>
+                <br>
+                <div id="finalGWA" style="font-weight: bold; margin-top: 10px"></div>
+                </div>
+
+            </div>
+        </main>
+
+            
+        </body>
+
+    <script type="py" src="main.py"></script>
+    </head>
+    </html>

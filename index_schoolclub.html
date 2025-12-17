@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>ICT 10 PYTHON</title>
+    <style>
+
+       .nav-item {
+            text-align: center;
+        }
+
+        nav.fixed-top {
+            top: 1px;
+            background-color: white;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+            border-width: 10px;
+            border-color: #1A2A80;
+            padding: 30px;
+            border-style: solid;
+        }
+
+        header {
+            font-family: 'Parkinsans', sans-serif;
+		    font-weight: 500;
+        }
+
+        body {
+            font-family: 'Parkinsans', sans-serif;
+		    font-weight: 500;
+            margin: 0;
+            padding-top: 250px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 20px;
+            margin-left: 20px; 
+        }
+
+        .col {
+            text-align: center;
+        }
+
+        img {
+            border-radius: 30px;
+            width: 750px;
+            margin-top: 50px;
+        }
+
+        select, button {
+            border-radius: 30px;
+            padding:10px;
+        }
+
+        body button {
+            padding: 20px;
+            background-color: #1A2A80;
+            color: white;
+            padding: 20px;
+            border-radius: 40px;
+            
+        }
+
+        button:hover {
+            color: #EA2264;
+        }
+
+        h1 {
+            color: #1A2A80;
+            font-weight: bold ;
+        }
+        
+
+    </style>
+
+    
+        <header>
+
+        <!-- NAVBAR DESIGN AREA -->
+        <div class="navbar">
+            <nav class="navbar navbar-expand-md fixed-top";>
+                <div class="container-fluid">
+
+                    <h1 style="text-align: left;"><span style="color: #EA2264;"> O</span>peration <span style="color: #EA2264;">B</span>rotherhood <span style="color: #EA2264;">Montessori</span> Center</h1>
+
+                        <div class="d-flex justify-content-center" >
+                            <ul class="navbar-nav mx-auto">
+                                                <li class="nav-item">
+                                                    <button class="btn btn-default"><a class="nav-link" href="index.html">Home</a></button>
+                                                </li>
+                                                <li class="nav-item">
+                                                    <button class="btn btn-default"><a class="nav-link" href="index_gwa.html">GWA Calculator</a></button>
+                                                </li>
+                                                <li class="nav-item">
+                                                    <button class="btn btn-default"><a class="nav-link" href="index_schoolclub.html"> School Clubs</a></button>
+                                                </li>
+                                                </ul>
+                                            </div>
+
+                                            <form class="d-flex" style="text-align: right;">
+                                            <input class="form-control" type="text" placeholder="search...">
+                                            <button class="btn"; style="color: #344F1F; margin-right: 20px;" type="button">Search</button>
+                                        </form>
+                                    </div>
+                                </nav>
+                            </div>
+                        </header>
+        
+        <body>
+            <!-- This section contains the file for the fonts -->
+            <div class="fonts">
+			<link rel="preconnect" href="https://fonts.googleapis.com">
+			<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+			<link href="https://fonts.googleapis.com/css2?family=Barriecito&family=Host+Grotesk:ital,wght@0,300..800;1,300..800&family=Parkinsans:wght@300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+
+			<link rel="preconnect" href="https://fonts.googleapis.com">
+			<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+			<link href="https://fonts.googleapis.com/css2?family=Barriecito&family=Caveat&family=Host+Grotesk:ital,wght@0,300..800;1,300..800&family=Parkinsans:wght@300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+	        </div>
+
+            <h1> School Club Information </h1>
+        <p> Select a club to get that club's information. </p>
+        
+        <br><br>
+
+        <!-- Below is the club selection -->
+        <label for="clubs_selection"> Select a club: </label>
+            <select name="clubs_selection" id="clubs_selection">
+                <option value="" disabled selected>Select a Club</option>
+                <option value="Marching Band">Marching Band</option>
+                <option value="Glee Club">Glee Club</option>
+                <option value="Dance Club">Dance Club</option>
+                <option value="Math Club">Math Club</option>
+                <option value="Science Club">Science Club</option>
+                <option value="Communications Arts Club">Communication Arts Club</option>
+                <option value="COCC Club">COCC Club</option>
+                <option value="Social Science Club">Social Science Club</option>
+                <option value="Volleyball Varsity">Volleyball Varsity</option>
+                <option value="Basketball Varsity">Basketball Varsity</option>
+            </select>
+
+            <br><br>
+
+            <button py-click="club_info_show" style="width: 500px;">Show Club Information</button>
+
+            <!-- I added this because it results to an error without it-->
+            <div id="pfchosenclub"></div>
+
+            <!--FOR THE LINE BREAK + OUTPUT-->
+            <div id="chosen_club" style="white-space: pre; text-align: center;"></div>
+
+            <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/be8a19b1-6fa9-4d93-83f3-cccbfed8c577/JAR_3329a.jpg">
+
+            </body>
+
+        
+    <script type="py" src="main.py"></script>
+    </head>
+    </html>
